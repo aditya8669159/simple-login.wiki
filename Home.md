@@ -12,7 +12,4 @@ Welcome to the simple-login wiki!
 				Class  :<label><input type ="text"></label><br>
 				DOB  :<label><input type ="date"></label>
 				
-				</div>
-			</form>
-		</body>
-	</html>
+				
